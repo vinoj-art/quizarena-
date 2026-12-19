@@ -1,0 +1,7 @@
+{
+  "title": "Sample: Web basics",
+  "questions": [
+    { "text": "Which language gives a web page its structure?", "options": ["HTML", "CSS", "SQL", "Python"], "correct": 0, "time": 15 },
+    { "text": "What does an HTTP status code 404 mean?", "options": ["Server error", "Redirect", "Not found", "Success"], "correct": 2, "time": 15 }
+  ]
+}

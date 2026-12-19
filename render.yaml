@@ -1,0 +1,9 @@
+# Optional "Blueprint" file: lets Render fill in the settings for you.
+services:
+  - type: web
+    name: quizarena
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
